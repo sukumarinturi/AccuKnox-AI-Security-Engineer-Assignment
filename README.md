@@ -7,8 +7,8 @@ Name: Sukumar Inturi
 - Question 1 - Book API and SQLite Database
 - Question 2 - Student Score Analysis and Visualization
 - Question 3 - CSV Data Import into SQLite
-- Question 4 - Python Project Link
-- Question 5 - Database Project Link
+- Question 4 - Your own Python project GitHub link
+- Question 5 - Your own database project GitHub link
 
 ## Assignment 2
 
@@ -18,5 +18,5 @@ Name: Sukumar Inturi
 
 ## Assignment 3
 
-- Question 9 - E-Commerce Spring Boot Project
+- Question 9 - Your own E-Commerce Spring Boot project GitHub link
 - Question 10 - Project Technical Challenges
